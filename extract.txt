@@ -1,0 +1,1 @@
+Open the provided questionData link. Read the assignment ID from the heading and inspect the embedded chart JavaScript, where each point includes a base64 PNG exact-value image. Decode each image, read its whole-dollar digits, and map the twelve date labels D01–D12 into report.json. Check every digit against the image before publishing.
